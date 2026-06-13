@@ -1,0 +1,17 @@
+# Claude
+.claude/scheduled_tasks.json
+.claude/plans/
+.claude/*.log
+
+# OS
+Thumbs.db
+.DS_Store
+
+# IDE
+.idea/
+.vscode/
+
+# Dependencies
+node_modules/
+__pycache__/
+*.pyc
